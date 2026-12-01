@@ -118,7 +118,7 @@
   "signals": [
     {"id": "BUZZ_CLIMATE_A_C_COMP_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "newtonMeters" }, "name": "A/C compressor load"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2605"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2605"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_REFRIG_P", "path": "Climate", "fmt": { "len": 8, "max": 51, "div": 5, "nullmax": 51, "unit": "bars" }, "name": "Refrigerant pressure"}
   ]},
@@ -818,51 +818,51 @@
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_096", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #96"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA0"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA0"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_097", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #97"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA1"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA1"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_098", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #98"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA2"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA2"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_099", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #99"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA3"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA3"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_100", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #100"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA4"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA4"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_101", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #101"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA5"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA5"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_102", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #102"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA6"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA6"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_103", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #103"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA7"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA7"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_104", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #104"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA8"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA8"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_105", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #105"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EA9"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EA9"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_106", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #106"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EAA"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EAA"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_107", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #107"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1EAB"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1EAB"}, "freq": 1,
   "signals": [
     {"id": "BUZZ_HVBAT_CELL_V_108", "path": "Battery.Cells", "fmt": { "len": 16, "max": 4.5, "min": 3, "div": 1000, "add": 1, "nullmax": 4.5, "unit": "volts" }, "name": "HV battery cell voltage, #108"}
   ]},
