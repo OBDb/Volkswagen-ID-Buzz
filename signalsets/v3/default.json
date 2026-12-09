@@ -55,7 +55,7 @@
   "signals": [
     {"id": "BUZZ_AUX_BAT_V",        "path": "Battery", "fmt": {            "len": 16, "max": 69,                        "div": 1000, "add": 4,                 "unit": "volts"       }, "name": "12V battery voltage",             "suggestedMetric": "starterBatteryVoltage"},
     {"id": "BUZZ_AUX_BAT_C",        "path": "Battery", "fmt": {"bix": 16,  "len": 32, "max": 1000000,  "min": -1000000, "div": 1000,             "sign": true, "unit": "amps"        }, "name": "12V battery current"},
-    {"id": "BUZZ_AUX_BAT_SOC",      "path": "Battery", "fmt": {"bix": 56,  "len": 8,  "max": 100,                                                              "unit": "percent"     }, "name": "12V battery soc"},
+    {"id": "BUZZ_AUX_BAT_SOC",      "path": "Battery", "fmt": {"bix": 56,  "len": 8,  "max": 100,                                                              "unit": "percent"     }, "name": "12V battery soc",                 "suggestedMetric": "starterBatteryStateOfCharge"},
     {"id": "BUZZ_AUX_BAT_T",        "path": "Battery", "fmt": {"bix": 64,  "len": 8,  "max": 215,      "min": -40,                   "add": -40,               "unit": "celsius"     }, "name": "Temperature, 12V battery"},
     {"id": "BUZZ_AUX_BAT_T_S",      "path": "Battery", "fmt": {"bix": 72,  "len": 8,  "max": 215,      "min": -40,                   "add": -40,               "unit": "celsius"     }, "name": "Temperature, 12V battery sensor"},
     {"id": "BUZZ_AUX_BAT_CHRG_TOT", "path": "Battery", "fmt": {"bix": 96,  "len": 32, "max": 10000000,                  "div": 10,                             "unit": "ampereHours" }, "name": "12V battery total charge"},
