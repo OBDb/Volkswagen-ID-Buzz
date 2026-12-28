@@ -432,7 +432,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E3E"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "BUZZ_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, alternate"}
+    {"id": "BUZZ_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, alternate"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E40"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -1066,7 +1066,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE00B9", "pri": "17", "tst": "B9", "dbg": true, "cmd": {"22": "465D"}, "freq": 1,
   "signals": [
-    {"id": "BUZZ_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.998046875, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
+    {"id": "BUZZ_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.9981, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
   ]}
 ],
 "signalGroups": [
